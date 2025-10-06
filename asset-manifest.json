@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/money-expense/static/css/main.3b71cc2a.css",
+    "main.js": "/money-expense/static/js/main.26148a5e.js",
+    "static/js/453.96453769.chunk.js": "/money-expense/static/js/453.96453769.chunk.js",
+    "index.html": "/money-expense/index.html",
+    "main.3b71cc2a.css.map": "/money-expense/static/css/main.3b71cc2a.css.map",
+    "main.26148a5e.js.map": "/money-expense/static/js/main.26148a5e.js.map",
+    "453.96453769.chunk.js.map": "/money-expense/static/js/453.96453769.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3b71cc2a.css",
+    "static/js/main.26148a5e.js"
+  ]
+}
