@@ -1,0 +1,31 @@
+{
+  "expenses": [
+    {
+      "id": "bf1f",
+      "userId": "bbc5",
+      "amount": 100,
+      "category": "food",
+      "description": "snacks",
+      "date": "2025-09-16"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "arun",
+      "password": "1234"
+    },
+    {
+      "id": "bbc5",
+      "username": "arun",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "8fa4",
+      "username": "FATHIMA",
+      "password": "123456",
+      "role": "user"
+    }
+  ]
+}
